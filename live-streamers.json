@@ -1,0 +1,28 @@
+{
+  "streamers": [
+    {
+      "twitchUsername": "GamesDoneQuick",
+      "streamData": {
+        "title": "Mario Kart Double Dash!! Randomizer (12 gold trophies) by @chafee_ - Disability and Neurodivergence Special - !hotfix !schedule",
+        "game": "Mario Kart: Double Dash!!",
+        "viewers": 1100,
+        "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gamesdonequick-{width}x{height}.jpg",
+        "startedAt": "2026-12-05T17:50:22Z"
+      }
+    },
+    {
+      "twitchUsername": "Zapwai",
+      "dkfUsername": "zapwai",
+      "streamData": {
+        "title": "Topics in Classical Analysis | Measure Theory",
+        "game": "Math",
+        "viewers": 6,
+        "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zapwai-{width}x{height}.jpg",
+        "startedAt": "2026-12-05T22:33:54Z"
+      }
+    }
+  ],
+  "updated": "2026-12-06T00:16:11.505Z",
+  "totalStreamers": 284,
+  "liveCount": 2
+}
