@@ -1,0 +1,28 @@
+{
+  "streamers": [
+    {
+      "twitchUsername": "FirebirdTPG",
+      "dkfUsername": "FirebirdTPG",
+      "streamData": {
+        "title": "Doing some more 3D Prints!",
+        "game": "Makers & Crafting",
+        "viewers": 1,
+        "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_firebirdtpg-{width}x{height}.jpg",
+        "startedAt": "2026-12-18T13:28:48Z"
+      }
+    },
+    {
+      "twitchUsername": "GamesDoneQuick",
+      "streamData": {
+        "title": "The Legend of Zelda 4P Randomizer Race ft @moneymerks @sirlinkalot @potato_pony @poolfloatg - Oops! All Zelda! - !hotfix !schedule",
+        "game": "The Legend of Zelda",
+        "viewers": 111,
+        "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gamesdonequick-{width}x{height}.jpg",
+        "startedAt": "2026-12-19T17:50:48Z"
+      }
+    }
+  ],
+  "updated": "2026-12-19T17:52:18.997Z",
+  "totalStreamers": 284,
+  "liveCount": 2
+}
